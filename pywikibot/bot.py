@@ -183,6 +183,8 @@ if TYPE_CHECKING:
     from pywikibot.site import BaseSite
 
 
+import utils.transport
+import utils.session
 AnswerType = Union[Iterable[Union[Tuple[str, str], Option]], Option]
 
 _GLOBAL_HELP = """
